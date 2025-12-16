@@ -1,0 +1,378 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="12.79" multi-file="no" uid="simp389f5dcd071840a884a4e839bdfd4845">
+  <meta>
+    <name>HW06_classdiagram_683120100115</name>
+    <authors>golazo zamba</authors>
+    <description />
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>5</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="group" type="Group" />
+        <value>111</value>
+      </counter>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>6</value>
+      </counter>
+      <counter>
+        <item-type type-id="property" type="Property" />
+        <value>10</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlClassDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.DiagramItems.Fields.OperationField</type>
+        <value>13</value>
+      </counter>
+    </fields>
+  </counters>
+  <alias-groups />
+  <management uid="md-ce15e3e8a1e74ca78aea603092817e96" name="" task-id-sequence="0">
+    <persons>
+      <person id="">
+        <first-name>golazo</first-name>
+        <last-name>zamba</last-name>
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-57e5f12a6185421e974953aa45214dd0" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <type id="Real ()" tid="" name="Real ()" description="" />
+      <type id="Bigreal" tid="" name="Bigreal" description="" />
+    </custom-types>
+  </types>
+  <items />
+  <models>
+    <model id="p921cb710997e47feb73b04a0d6f479d9_826668780" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author> </author>
+        </authors>
+        <description />
+        <creation-date>12/16/2025 11:37:06</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="uml-class" id="p5bd66597bec345eca2efb0425acffee7_828094686" name="ClassDiagram1" order-index="1" uid="" show-id="false" show-name="true" show-parent-name="false" name-style="local-auto-parents" show-stereotypes="true" show-tagged-values="false" show-template-parameters="true" show-fields="true" show-field-tags="true" show-empty-compartments="true" show-special-indicators="false" show-rules="true" show-attributes="true" show-attribute-visibility="true" show-operations="true" show-operation-parameters="true" show-operation-visibility="true" show-visibility-sign="true" show-nullability="true" show-sequence-number="false" show-extension-points="false" show-relationship-texts="true" show-data="true" show-description="false" show-field-description="false" auto-routed-paths="false" default-line-style="default" view-location="-100,-100">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>12/16/2025 11:37:06</creation-date>
+          <change-date>12/16/2025 11:45:23</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="1b19fdd4a3734a4d9495337cf8673701" cid="C002" type="class" name="Earth" style-class="" change-tracking-state="added" creator="" creation-date="12/16/2025 11:38:19" visibility="undefined">
+            <owned-items>
+              <owned-item ref="3afcbd384aa640249f72f0c74a82c72f" />
+              <owned-item ref="388a30c6a6ed48d08a5a1b1d9b4602a5" />
+              <owned-item ref="0b46edcdd4844d179025a986e24d5408" />
+              <owned-item ref="b21f14a2eb204b62970b1e957feeeb92" />
+            </owned-items>
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="horizontal-linear" colors="#FFF2F2F2,#FF82C881" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <attributes>
+              <attribute id="a65b0b5d3f2d4434a8341fc87049d1bdf769" cid="PROP001" name="G" creation-date="12/16/2025 11:38:52" property-ref="3afcbd384aa640249f72f0c74a82c72f" />
+              <attribute id="af33f71c7e9cb43ce81994cf1c4542c37131" cid="PROP002" name="" creation-date="12/16/2025 11:39:23" property-ref="388a30c6a6ed48d08a5a1b1d9b4602a5" />
+              <attribute id="a14461c9732d2474b990bc130f4a676b2741" cid="PROP003" name="Radius" creation-date="12/16/2025 11:39:24" property-ref="0b46edcdd4844d179025a986e24d5408" />
+              <attribute id="ac31a5d453a5344c3911893129366c005129" cid="PROP004" name="Mass" creation-date="12/16/2025 11:39:49" property-ref="b21f14a2eb204b62970b1e957feeeb92" />
+            </attributes>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="3afcbd384aa640249f72f0c74a82c72f" cid="PROP001" type="property" name="G" style-class="" owner="1b19fdd4a3734a4d9495337cf8673701" creator="" creation-date="12/16/2025 11:38:52" visibility="public">
+            <feature />
+            <structural-feature type="Real" type-id="Uml.Real" />
+            <property default-value="9.8">
+              <source-codes>
+                <source-code language="ActionScript" uid="scs-c98bb3b1-c0d6-47c3-8c14-aa533f4c9518" />
+              </source-codes>
+            </property>
+          </item>
+          <item id="388a30c6a6ed48d08a5a1b1d9b4602a5" cid="PROP002" type="property" name="" style-class="" owner="1b19fdd4a3734a4d9495337cf8673701" creator="" creation-date="12/16/2025 11:39:23" visibility="private">
+            <feature />
+            <structural-feature type="" type-id="" />
+            <property />
+          </item>
+          <item id="0b46edcdd4844d179025a986e24d5408" cid="PROP003" type="property" name="Radius" style-class="" owner="1b19fdd4a3734a4d9495337cf8673701" creator="" creation-date="12/16/2025 11:39:24" visibility="public">
+            <feature />
+            <structural-feature type="Real" type-id="Uml.Real" />
+            <property default-value="6.3781E6">
+              <source-codes>
+                <source-code language="ActionScript" uid="scs-61e3420b-d98a-48e0-a668-55b905377013" />
+              </source-codes>
+            </property>
+          </item>
+          <item id="b21f14a2eb204b62970b1e957feeeb92" cid="PROP004" type="property" name="Mass" style-class="" owner="1b19fdd4a3734a4d9495337cf8673701" creator="" creation-date="12/16/2025 11:39:49" visibility="public">
+            <feature />
+            <structural-feature type="Bigreal" type-id="Bigreal" />
+            <property default-value="5.97E24">
+              <source-codes>
+                <source-code language="ActionScript" uid="scs-fdbe8b77-f756-42c9-ab7c-2c53b981baec" />
+              </source-codes>
+            </property>
+          </item>
+          <item id="b0c5a8a8d55640fe815ceef9808c37cf" cid="C003" type="class" name="Circle" style-class="" change-tracking-state="added" creator="" creation-date="12/16/2025 11:43:54">
+            <owned-items>
+              <owned-item ref="a6b82f71207a4799823833e7257c91fd" />
+            </owned-items>
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="horizontal-linear" colors="#FFF2F2F2,#FFF7B172" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <attributes>
+              <attribute id="a0228db39bb554db89e97da7a931538d9512" cid="PROP005" name="radius" creation-date="12/16/2025 11:44:40" property-ref="a6b82f71207a4799823833e7257c91fd" />
+            </attributes>
+            <operations>
+              <operation id="o38537e486f874dcc9e4a6e8f4eab4e75799" cid="ELEM003" name="Circle" creation-date="12/16/2025 11:44:56" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p6e15f7b91adb421dba58fdb1e3e31d16" name="radius" type="Real" type-id="Uml.Real">
+                    <tagged-values>
+                      <tagged-value id="tv416d69f1790c43cbae9314702df6999d" name="set_radius" type="reference" multiple="false" ref="a6b82f71207a4799823833e7257c91fd" />
+                    </tagged-values>
+                  </parameter>
+                </parameters>
+                <stereotypes>
+                  <stereotype>create</stereotype>
+                </stereotypes>
+              </operation>
+              <operation id="of5fa9dd94b5748b094a5ead08616f1bf334" cid="ELEM004" name="area" creation-date="12/16/2025 11:45:04" type="" type-id="" visibility="public" />
+              <operation id="o67435992a37b4510bc6fdc884958b5aa54" cid="ELEM005" name="printinfo" creation-date="12/16/2025 11:45:12" type="" type-id="" visibility="public" />
+            </operations>
+          </item>
+          <item id="a6b82f71207a4799823833e7257c91fd" cid="PROP005" type="property" name="radius" style-class="" owner="b0c5a8a8d55640fe815ceef9808c37cf" creator="" creation-date="12/16/2025 11:44:40" visibility="private">
+            <feature />
+            <structural-feature type="Real" type-id="Uml.Real" />
+            <property />
+          </item>
+          <item id="55c41f437d584478aafa0995bf6a45be" cid="C004" type="class" name="Cylinder" style-class="" change-tracking-state="added" creator="" creation-date="12/16/2025 11:45:20">
+            <owned-items>
+              <owned-item ref="f38befbaaf124ffa8a61291d3f8536ef" />
+              <owned-item ref="04e7ee61106745ed975f0ad1c6a9488e" />
+            </owned-items>
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="horizontal-linear" colors="#FFF2F2F2,#FF5A7DB8" />
+              <border color="#FF555555" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <attributes>
+              <attribute id="a2eb2dc8c2fea4386bcd8aa33d21760ee396" cid="PROP006" name="radius" creation-date="12/16/2025 11:45:38" property-ref="f38befbaaf124ffa8a61291d3f8536ef" />
+              <attribute id="a4bc673ae2c0b4afdaa4bdf6f9d8d7a56619" cid="PROP007" name="length" creation-date="12/16/2025 11:45:50" property-ref="04e7ee61106745ed975f0ad1c6a9488e" />
+            </attributes>
+            <operations>
+              <operation id="oaab9fb01a0004b7388bf85430aa5a9e6933" cid="ELEM006" name="Cylinder" creation-date="12/16/2025 11:46:34" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p5e1f1300b62f4d14a1208f77182eb794" name="radius" type="Real" type-id="Uml.Real">
+                    <tagged-values>
+                      <tagged-value id="tvbde79866fa6843cfa2a47b362c46bf7c" name="set_radius" type="reference" multiple="false" ref="f38befbaaf124ffa8a61291d3f8536ef" />
+                    </tagged-values>
+                  </parameter>
+                  <parameter id="p1e59c1e851e74ec2bc3f1f4a35a9d19b" name="length" type="Real" type-id="Uml.Real">
+                    <tagged-values>
+                      <tagged-value id="tv38256a22f5fa45a986ec7e03954ba562" name="set_length" type="reference" multiple="false" ref="04e7ee61106745ed975f0ad1c6a9488e" />
+                    </tagged-values>
+                  </parameter>
+                </parameters>
+                <stereotypes>
+                  <stereotype>create</stereotype>
+                </stereotypes>
+              </operation>
+              <operation id="obab3746d80124b6f9eb03c9190e77d70215" cid="ELEM007" name="area" creation-date="12/16/2025 11:46:42" type="Real" type-id="Uml.Real" visibility="public" />
+              <operation id="o0b4b038e4f9244ec8abf9a0fa96760eb629" cid="ELEM008" name="volume" creation-date="12/16/2025 11:47:12" type="Real" type-id="Uml.Real" visibility="public" />
+              <operation id="o7351172d1f784ff38056db9172834d48860" cid="ELEM009" name="printinfo" creation-date="12/16/2025 11:47:29" type="" type-id="" visibility="public" />
+            </operations>
+          </item>
+          <item id="279fa3073a6e44c7b1bb45418e566d6b" cid="C005" type="class" name="Rectangle" style-class="" change-tracking-state="added" creator="" creation-date="12/16/2025 11:45:23" visibility="undefined">
+            <owned-items>
+              <owned-item ref="a64041030fe8427dbcc8a0b569509b54" />
+              <owned-item ref="94dbfa12856149e68c1cdf49eeab9794" />
+            </owned-items>
+            <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+              <text-style type="name" use-defaults="false" color="#FF555555" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="text" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+              <text-style type="tagged-value" use-defaults="false" color="#FF555555" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <text-style type="stereotype" use-defaults="false" color="#FF555555" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+              <background type="horizontal-linear" colors="#FFF2F2F2,#FFD500D5" />
+              <border color="#FFD500D5" width="2" dash-style="Solid" />
+              <label-connector color="#80000000" width="1" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="1" glow-color="#FFFFFFFF" accuracy="0.9">
+                  <text-style type="name" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;11.25;B" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="part-header" use-defaults="false" color="#FF1E1E1E" font="Verdana;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="text" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" vertical-alignment="center" shadow="false" />
+                  <text-style type="tagged-value" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9.75;" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <text-style type="stereotype" use-defaults="false" color="#FFE9E9E9" font="Segoe UI;9;I" horizontal-alignment="center" vertical-alignment="center" shadow="false" />
+                  <background type="solid" colors="#FF203D85,#FF203D85" />
+                  <border color="#FF203D85" width="2" dash-style="Solid" />
+                  <label-connector color="#80000000" width="1" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <attributes>
+              <attribute id="aa22334e36c954fbe9183cd48795fc03c857" cid="PROP008" name="width" creation-date="12/16/2025 11:47:59" property-ref="a64041030fe8427dbcc8a0b569509b54" />
+              <attribute id="a95e83ed87c434b4796d0ae87be83564c920" cid="PROP009" name="height" creation-date="12/16/2025 11:48:06" property-ref="94dbfa12856149e68c1cdf49eeab9794" />
+            </attributes>
+            <operations>
+              <operation id="o360efeaf74b24617aad1d6ad80dea82e734" cid="ELEM010" name="Rectangle" creation-date="12/16/2025 11:48:24" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p97d4c92301844e8a991fbcb05e961814" name="width" type="Real" type-id="Uml.Real">
+                    <tagged-values>
+                      <tagged-value id="tv828db82b66ae487eb100baa92fdddef2" name="set_width" type="reference" multiple="false" ref="a64041030fe8427dbcc8a0b569509b54" />
+                    </tagged-values>
+                  </parameter>
+                  <parameter id="p0474ea5f59c64326abd55f5c2ed45dbc" name="height" type="Real" type-id="Uml.Real">
+                    <tagged-values>
+                      <tagged-value id="tv66ca53bc7faf48ee8befa2d697cc55f8" name="set_height" type="reference" multiple="false" ref="94dbfa12856149e68c1cdf49eeab9794" />
+                    </tagged-values>
+                  </parameter>
+                </parameters>
+                <stereotypes>
+                  <stereotype>create</stereotype>
+                </stereotypes>
+              </operation>
+              <operation id="o3fa2192cec0f405495d22024ddd8ceb2791" cid="ELEM011" name="area" creation-date="12/16/2025 11:48:29" type="Real" type-id="Uml.Real" visibility="public" />
+              <operation id="oac5b68113b5d404180aeec8373c83a87454" cid="ELEM012" name="printinfo" creation-date="12/16/2025 11:48:39" type="" type-id="" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="f38befbaaf124ffa8a61291d3f8536ef" cid="PROP006" type="property" name="radius" style-class="" owner="55c41f437d584478aafa0995bf6a45be" creator="" creation-date="12/16/2025 11:45:38" visibility="private">
+            <feature />
+            <structural-feature type="Real" type-id="Uml.Real" />
+            <property />
+          </item>
+          <item id="04e7ee61106745ed975f0ad1c6a9488e" cid="PROP007" type="property" name="length" style-class="" owner="55c41f437d584478aafa0995bf6a45be" creator="" creation-date="12/16/2025 11:45:50" visibility="private">
+            <feature />
+            <structural-feature type="Real" type-id="Uml.Real" />
+            <property />
+          </item>
+          <item id="a64041030fe8427dbcc8a0b569509b54" cid="PROP008" type="property" name="width" style-class="" owner="279fa3073a6e44c7b1bb45418e566d6b" creator="" creation-date="12/16/2025 11:47:59" visibility="private">
+            <feature />
+            <structural-feature type="Real" type-id="Uml.Real" />
+            <property />
+          </item>
+          <item id="94dbfa12856149e68c1cdf49eeab9794" cid="PROP009" type="property" name="height" style-class="" owner="279fa3073a6e44c7b1bb45418e566d6b" creator="" creation-date="12/16/2025 11:48:06" visibility="private">
+            <feature />
+            <structural-feature type="Real" type-id="Uml.Real" />
+            <property />
+          </item>
+        </abstract-items>
+        <layer id="08f52ffb0dce41949d88349ccb35ee63" name="Default" visible="true" enabled="true" locked="false">
+          <item id="1b19fdd4a3734a4d9495337cf8673701" iid="4e6ad7ae6b7747e6a16b70f6183b095e" creation-date="12/16/2025 11:38:19" order-index="0" type="entity">
+            <layout ax="-3" ay="-58" awidth="129" aheight="160" x="-3" y="-58" width="129" height="160" rotation-center="-5.5,0" />
+            <class />
+          </item>
+          <item id="b0c5a8a8d55640fe815ceef9808c37cf" iid="e5da8ffe51a54116b30ef3f02638312c" creation-date="12/16/2025 11:43:54" order-index="1" type="entity">
+            <layout ax="239" ay="-58" awidth="140" aheight="160" x="239" y="-67" width="140" height="160" />
+            <class />
+          </item>
+          <item id="55c41f437d584478aafa0995bf6a45be" iid="19a4e39b54294febb9293c1416b84bc3" creation-date="12/16/2025 11:45:20" order-index="2" type="entity">
+            <layout ax="-8.5" ay="131" awidth="134.5" aheight="160" x="-2" y="131" width="134.5" height="160" rotation-center="75.25,0" />
+            <class />
+          </item>
+          <item id="279fa3073a6e44c7b1bb45418e566d6b" iid="d2d19ed74d62442788be73a85cdd2b51" creation-date="12/16/2025 11:45:23" order-index="3" type="entity">
+            <layout ax="225" ay="138" awidth="292" aheight="160" x="225" y="138" width="140" height="160" />
+            <class />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>
